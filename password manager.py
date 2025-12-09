@@ -36,7 +36,7 @@ def main():
                 "password": password
             }
             save_passwords(passwords)
-            print("Saved ✅")
+            print("Saved ")
 
         elif choice == "2":
             site = input("Website: ")
@@ -44,10 +44,10 @@ def main():
                 print("Username:", passwords[site]["username"])
                 print("Password:", passwords[site]["password"])
             else:
-                print("Not found ❌")
+                print("Not found ")
 
         elif choice == "3":
-            print("Goodbye 👋")
+            print("Goodbye ")
             break
 
         else:
@@ -56,3 +56,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
